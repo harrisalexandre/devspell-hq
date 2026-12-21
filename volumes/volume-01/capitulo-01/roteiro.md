@@ -22,7 +22,7 @@ Eco ainda é um robô pequeno em construção. Zero já o trata como parceiro de
 ### Cena 1 — Um segundo que não devia existir (quadros 1–4)
 **Função:** abrir com uma imagem intrigante e prometer o tom sem revelar o evento inteiro.
 
-1. **Tela quase preta.** Um cursor pisca no canto de uma janela de terminal. Ao fundo, só o zumbido baixo de um computador. *Sem fala.*
+1. **Tela quase preta.** Um cursor pisca no canto de uma janela de terminal. Ao fundo, só o zumbido baixo de um computador. **Narração:** “Naquela noite, Zero só queria terminar mais um teste.”
 2. **Plano do quarto à noite**, visto de trás de Zero. A bancada está acesa; ao lado dela há livros, peças, um headset de VR e arte de um jogo fictício. Zero está sentado diante da bancada, inclinado sobre uma placa e alcança uma conexão. *Sem fala.*
 3. **Close nas mãos.** Ele conecta um pequeno módulo prateado à placa. Uma etiqueta sem impressão está colada no módulo; a identificação `silício / lote 7` aparece como legenda tipográfica fora da arte. A solda está torta, mas segura.
 4. **Tela do notebook.** Uma linha de teste aparece: `bridge.init()`. O cursor dá uma piscada mais longa. Zero franze a testa. **Zero:** “Agora não.”
@@ -86,6 +86,10 @@ Eco ainda é um robô pequeno em construção. Zero já o trata como parceiro de
 38. O monitor apaga por uma fração de segundo. Na escuridão, a janela mostra o céu dividido em linhas de código binário. Zero fica imóvel, sem pose de herói.
 39. Eco emite um som curto. Sua tela, antes desligada, mostra uma seta apontando para a janela. Zero olha para ele. **Zero:** “Eu não programei isso.”
 40. **Quadro final, tela quase cheia:** no monitor, `ERROR 502`. A janela aparece refletida no vidro da tela; no reflexo, o céu continua cortado por zeros e uns. Sem explicação, sem legenda final. *Fim do capítulo.*
+
+## Narração e texto na página
+
+A narração usa caixas pequenas sobre a arte; as falas ficam em balões separados. O texto é diagramado no leitor, fora dos PNGs, para manter leitura nítida e revisão fácil. Nos três primeiros quadros, a voz é curta e cotidiana; a imagem continua fazendo a maior parte do trabalho.
 
 ## Artes de aprovação
 
