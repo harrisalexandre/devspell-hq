@@ -63,6 +63,22 @@ Este plano organiza a arte dos 40 quadros antes de continuar a geração. Cada q
 
 Todas terão uma composição vertical 9:16 própria, sem título rasterizado. O HTML coloca título e número numa área de respiro consistente. Cada capa usa um símbolo ou cenário específico do capítulo; a capa não deve ser só um retrato de Zero. As capas serão geradas depois de aprovar este padrão visual e a ficha de continuidade.
 
+## Formato de leitura: webtoon vertical
+
+O leitor atual funciona como um slideshow: mostra um quadro por vez, centralizado, com botões de anterior/próximo. Isso explica por que parece uma galeria de imagens e não uma HQ. A versão nova deve ser uma tira contínua de cima para baixo, com todos os quadros no mesmo fluxo. A navegação principal passa a ser o scroll; progresso e notas de avaliação acompanham o capítulo sem substituir a leitura.
+
+O que vale estudar em *Solo Leveling* é o uso do formato, não copiar a arte: leitura vertical contínua; quadros que mudam de tamanho e proporção para marcar importância; espaço entre imagens usado para desacelerar ou criar expectativa; detalhes apresentados antes de uma revelação ampla; balões no fluxo; silhuetas e perspectivas fortes nos momentos de ação. A análise do formato em [Solo Leveling](https://canmom.art/crit/comics/solo-leveling) descreve os gutters amplos, as composições que variam livremente e o uso de perspectiva/velocidade. O manual oficial de criação do WEBTOON recomenda variar largura, forma e tamanho, manter até dois quadros visíveis de cada vez, usar no máximo três balões por quadro e aumentar o espaço nas transições de cena ([Creator Resource Handbook, pp. 15–18](https://webtoons-static.pstatic.net/creator101/en/pdf/Creators-Resource-Handbook-Updated.pdf?dt=2024011001#page=15)). Um editor do WEBTOON também destaca que o ritmo é construído quadro a quadro e que os vazios verticais podem prolongar a tensão ([entrevista de 2025](https://www.comicsbeat.com/interview-ethan-leblanc-on-reformatting-beneath-the-trees-where-nobody-sees-other-comics-to-webtoons-vertical-scroll/)).
+
+### Tradução para DevSpell
+
+- Os 40 itens do roteiro são **batidas narrativas**, não 40 cartões idênticos. Cada batida recebe uma composição: insert estreito, detalhe, plano médio, plano aberto, impacto alto ou revelação longa.
+- A arte gerada pode continuar em 9:16 como base visual, mas o painel publicado terá recorte e largura variáveis. Para novos lotes, a proporção de cada arquivo será escolhida pela composição, e não fixada em 9:16 por padrão.
+- Espaço normal entre batidas: cerca de 1/3 a 1/2 de uma altura de tela. Entre flashback/presente e antes do céu codificado: espaço maior. O quadro 40 recebe um intervalo curto antes de `ERROR 502`, e o fim da rolagem termina no erro.
+- O capítulo começa quieto e concreto. O ritmo fica mais fechado nos testes, quebra de espaço maior no primeiro sinal impossível e quadro de impacto no céu. Linhas de velocidade, distorção e brilho só entram quando a anomalia acontece; o início não deve parecer uma luta.
+- Balões e legendas serão camada HTML posicionada sobre cada painel, com texto exato e legível. Fundo, borda, fonte e cauda fazem o balão parecer parte da HQ; nada de fala solta num painel lateral. Posição registrada por quadro para não cobrir olhos, mãos ou objeto narrativo.
+- No celular, o leitor vê no máximo um quadro inteiro e uma pista do próximo. No desktop, a coluna mantém largura de leitura e o espaço vertical continua guiando o scroll. Não mostrar 40 quadros numa grade.
+- O leitor mantém aprovação/comentário individual, mas cada avaliação fica recolhida sob seu quadro para não interromper o fluxo.
+
 ## Checklist antes de gerar cada lote
 
 1. Confirmar personagem, roupa, idade e objetos visíveis com a ficha de continuidade.

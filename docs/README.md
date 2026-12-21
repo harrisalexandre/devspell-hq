@@ -12,7 +12,7 @@ Conjunto inicial de documentos para organizar o universo, a identidade e a narra
 - [Roteiro do volume 1, capítulo 1](../volumes/volume-01/capitulo-01/roteiro.md) — sete cenas e 40 quadros em versão para revisão.
 - [Plano visual do capítulo 1](plano_visual_capitulo_01.md) — ficha de continuidade, variedade de enquadramentos e decupagem dos 40 quadros, incluindo texto e posição de balões/captions.
 - [Página da HQ](../index.html) — sinopse, volumes e capítulos em acordeões.
-- [Leitor do capítulo 1](../capitulos/volume-01-capitulo-01.html) — leitor quadro a quadro para revisão de arte e roteiro.
+- [Leitor do capítulo 1](../capitulos/volume-01-capitulo-01.html) — leitura vertical contínua com balões e revisão individual por quadro.
 
 ## Estado editorial
 
