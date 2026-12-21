@@ -22,7 +22,7 @@ Este plano organiza a arte dos 40 quadros antes de continuar a geração. Cada q
 | 02 | Plano geral por trás de Zero; janela à esquerda e bancada iluminada ao centro. Ele tenta encaixar a conexão. | Balão: “Só falta essa conexão.” |
 | 03 | Macro oblíquo das mãos, módulo prateado e solda imperfeita. | Silêncio. |
 | 04 | Insert frontal do monitor; reflexo parcial de Zero na lateral, cursor parado. | Balão: “Agora não.” |
-| 05 | Close extremo do olho de Zero; no reflexo, cursor, desenho de circuito e skyline tecnológico distante. O foco é a ambição dele, sem pai, mãe ou cena familiar. | Caption curta: “O futuro parecia caber numa tela.” |
+| 05 | Zero adulto aparece na parte inferior do quadro, sentado à bancada e pensando. Acima dele, pela janela, a vista de uma cidade tecnológica distante representa sua ambição profissional. Dois planos separados; nada aparece dentro do olho. | Caption curta: “O futuro parecia caber numa tela.” |
 | 06 | Flashback por cima do ombro do Zero adolescente diante de um MMORPG/anime original: cavaleiro de gelo e espada rúnica numa fortaleza nevada. Sem nave. | Silêncio. |
 | 07 | Plano lateral baixo da miniatura de carro temporal improvisado, controle aberto e caderno de robôs; Zero adolescente entra no quadro. | Zero jovem: “E se desse pra fazer de verdade?” |
 | 08 | Plano detalhe da roda torta da miniatura antiga na prateleira; Zero adulto aparece desfocado ao fundo. | Sem legenda. |

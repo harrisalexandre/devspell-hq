@@ -30,7 +30,7 @@ Eco ainda é um robô pequeno em construção. Zero já o trata como parceiro de
 ### Cena 2 — Antes de querer construir o futuro (quadros 5–10)
 **Função:** dar contexto ao sonho por lembrança sensorial, sem transformar a página em explicação.
 
-5. O cursor vira um círculo de luz refletido no olho de Zero. O brilho da bancada dissolve para a luz de um monitor menor, anos antes. *Transição visual, sem legenda.*
+5. **Zero no presente, abaixo no quadro**, sentado à bancada, cotovelo apoiado e queixo na mão, olhando pensativo para cima. **Acima dele**, pela janela, aparece uma vista ampla de um campus de tecnologia e da cidade ao longe. A ambição de trabalhar no Vale do Silício entra como imagem, sem mostrar família nem colocar a paisagem dentro do olho. *Caption curta: “O futuro parecia caber numa tela.”*
 6. **Flashback curto:** Zero mais novo, sentado perto da tela, assiste a uma cena de ficção científica em que alguém entra num mundo virtual. A imagem exibida é genérica e original; vemos mais o reflexo no rosto dele do que a tela.
 7. No mesmo ambiente, uma miniatura de carro com fita adesiva e um controle aberto dividem espaço com um caderno cheio de desenhos de robôs. **Zero jovem:** “E se desse pra fazer de verdade?”
 8. **Corte de volta ao presente.** O Zero atual olha a miniatura antiga, agora presa à estante. Uma roda ainda está torta. Ele sorri, quase sem perceber.
