@@ -22,9 +22,9 @@ Eco ainda é um robô pequeno em construção. Zero já o trata como parceiro de
 ### Cena 1 — Um segundo que não devia existir (quadros 1–4)
 **Função:** abrir com uma imagem intrigante e prometer o tom sem revelar o evento inteiro.
 
-1. **Tela quase preta.** Um cursor pisca no canto de uma janela de terminal. Ao fundo, só o zumbido baixo de um computador. **Narração:** “Naquela noite, Zero só queria terminar mais um teste.”
-2. **Plano do quarto à noite**, visto de trás de Zero. A bancada está acesa; ao lado dela há livros, peças, um headset de VR e arte de um jogo fictício. Zero está sentado diante da bancada, inclinado sobre uma placa e alcança uma conexão. *Sem fala.*
-3. **Close nas mãos.** Ele conecta um pequeno módulo prateado à placa. Uma etiqueta sem impressão está colada no módulo; a identificação `silício / lote 7` aparece como legenda tipográfica fora da arte. A solda está torta, mas segura.
+1. **Tela quase preta.** Um cursor pisca no canto de uma janela de terminal. Ao fundo, só o zumbido baixo de um computador. *Sem texto.*
+2. **Plano do quarto à noite**, visto de trás de Zero. A bancada está acesa; ao lado dela há livros, peças, um headset de VR e arte de um jogo fictício. Zero está inclinado sobre a placa tentando encaixar uma conexão. Um balão pequeno, ao lado da cabeça dele: **“Só falta essa conexão.”**
+3. **Close nas mãos.** Ele conecta um pequeno módulo prateado à placa. Uma etiqueta sem impressão está colada no módulo. A solda está torta, mas segura. *Sem texto; deixar o close segurar o quadro.*
 4. **Tela do notebook.** Uma linha de teste aparece: `bridge.init()`. O cursor dá uma piscada mais longa. Zero franze a testa. **Zero:** “Agora não.”
 
 ### Cena 2 — Antes de querer construir o futuro (quadros 5–10)
@@ -89,7 +89,7 @@ Eco ainda é um robô pequeno em construção. Zero já o trata como parceiro de
 
 ## Narração e texto na página
 
-A narração usa caixas pequenas sobre a arte; as falas ficam em balões separados. O texto é diagramado no leitor, fora dos PNGs, para manter leitura nítida e revisão fácil. Nos três primeiros quadros, a voz é curta e cotidiana; a imagem continua fazendo a maior parte do trabalho.
+O começo não usa caixas de narração. O primeiro quadro fica em silêncio; o segundo leva um balão curto junto de Zero; o terceiro volta ao silêncio. O texto é diagramado no leitor, fora dos PNGs, para manter leitura nítida e revisão fácil.
 
 ## Artes de aprovação
 
