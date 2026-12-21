@@ -17,4 +17,4 @@ Conjunto inicial de documentos para organizar o universo, a identidade e a narra
 
 As ideias registradas como **proposta** servem para discussão e podem mudar. Os elementos já informados pelo criador — Zero como protagonista, Saboski como mentor, os seis heróis, a origem no quarto de Zero, o clique sincronizado com o céu e os Coletores — são tratados como base atual.
 
-O capítulo 1 está em revisão de texto. As imagens dos quadros ainda não foram produzidas; os placeholders do leitor deixam essa etapa explícita. Os demais capítulos têm resumos de planejamento, não roteiros fechados.
+O roteiro do capítulo 1 está em revisão. Os três primeiros quadros têm arte conceitual 9:16 para aprovação de design; os quadros restantes seguem como placeholders até essa aprovação. Os demais capítulos têm resumos de planejamento, não roteiros fechados.

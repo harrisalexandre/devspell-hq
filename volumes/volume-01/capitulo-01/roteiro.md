@@ -23,8 +23,8 @@ Eco ainda é um robô pequeno em construção. Zero já o trata como parceiro de
 **Função:** abrir com uma imagem intrigante e prometer o tom sem revelar o evento inteiro.
 
 1. **Tela quase preta.** Um cursor pisca no canto de uma janela de terminal. Ao fundo, só o zumbido baixo de um computador. *Sem fala.*
-2. **Plano do quarto à noite**, visto de trás de Zero. A bancada está acesa; ao lado dela há livros, peças, um headset de VR e arte de um jogo fictício. Zero segura um cabo com os dentes enquanto tenta encaixá-lo. *Sem fala.*
-3. **Close na mão.** Ele conecta um pequeno módulo prateado à placa. Uma etiqueta escrita à mão: `silício / lote 7`. A solda está torta, mas segura.
+2. **Plano do quarto à noite**, visto de trás de Zero. A bancada está acesa; ao lado dela há livros, peças, um headset de VR e arte de um jogo fictício. Zero está sentado diante da bancada, inclinado sobre uma placa e alcança uma conexão. *Sem fala.*
+3. **Close nas mãos.** Ele conecta um pequeno módulo prateado à placa. Uma etiqueta sem impressão está colada no módulo; a identificação `silício / lote 7` aparece como legenda tipográfica fora da arte. A solda está torta, mas segura.
 4. **Tela do notebook.** Uma linha de teste aparece: `bridge.init()`. O cursor dá uma piscada mais longa. Zero franze a testa. **Zero:** “Agora não.”
 
 ### Cena 2 — Antes de querer construir o futuro (quadros 5–10)
@@ -86,6 +86,10 @@ Eco ainda é um robô pequeno em construção. Zero já o trata como parceiro de
 38. O monitor apaga por uma fração de segundo. Na escuridão, a janela mostra o céu dividido em linhas de código binário. Zero fica imóvel, sem pose de herói.
 39. Eco emite um som curto. Sua tela, antes desligada, mostra uma seta apontando para a janela. Zero olha para ele. **Zero:** “Eu não programei isso.”
 40. **Quadro final, tela quase cheia:** no monitor, `ERROR 502`. A janela aparece refletida no vidro da tela; no reflexo, o céu continua cortado por zeros e uns. Sem explicação, sem legenda final. *Fim do capítulo.*
+
+## Artes de aprovação
+
+Os quadros 1, 2 e 3 têm arte conceitual vertical em composição 9:16. São referências de design para aprovação, não páginas finais: o quadro 2 fixa o Zero e o ambiente do quarto; o quadro 3 fixa a linguagem de mãos, placa e módulo. Não gerar os quadros 4–40 antes da aprovação destas três imagens.
 
 ## Notas de revisão
 

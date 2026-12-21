@@ -8,7 +8,7 @@ HQ de fantasia tecnológica ligada ao universo do jogo DevSpell. Esta publicaç�
 - [Volume 1, capítulo 1 — leitor quadro a quadro](capitulos/volume-01-capitulo-01.html)
 - [Roteiro em Markdown](volumes/volume-01/capitulo-01/roteiro.md)
 
-O capítulo 1 tem 40 quadros planejados em sete cenas. O leitor web usa placeholders até o texto ser aprovado. Os outros 29 capítulos têm resumos de planejamento; ainda não são roteiros finalizados.
+O capítulo 1 tem 40 quadros planejados em sete cenas. Os três primeiros receberam arte 9:16 para aprovação do design; a avaliação por quadro fica salva no navegador e pode ser copiada. Os outros 37 quadros aguardam essa aprovação. Os outros 29 capítulos têm resumos de planejamento; ainda não são roteiros finalizados.
 
 ## Documentos
 
