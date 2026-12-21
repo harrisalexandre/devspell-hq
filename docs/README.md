@@ -10,11 +10,12 @@ Conjunto inicial de documentos para organizar o universo, a identidade e a narra
 - [Dossiê onomástico](dossie_onomastico.md) — leitura simbólica dos nomes principais e convenções para nomes futuros.
 - [Mapa de volumes e capítulos](mapa_de_volumes_e_capitulos.md) — arco inicial proposto em cinco volumes e 30 capítulos.
 - [Roteiro do volume 1, capítulo 1](../volumes/volume-01/capitulo-01/roteiro.md) — sete cenas e 40 quadros em versão para revisão.
+- [Plano visual do capítulo 1](plano_visual_capitulo_01.md) — ficha de continuidade, variedade de enquadramentos e decupagem dos 40 quadros, incluindo texto e posição de balões/captions.
 - [Página da HQ](../index.html) — sinopse, volumes e capítulos em acordeões.
-- [Leitor do capítulo 1](../capitulos/volume-01-capitulo-01.html) — leitor quadro a quadro com placeholders de texto.
+- [Leitor do capítulo 1](../capitulos/volume-01-capitulo-01.html) — leitor quadro a quadro para revisão de arte e roteiro.
 
 ## Estado editorial
 
 As ideias registradas como **proposta** servem para discussão e podem mudar. Os elementos já informados pelo criador — Zero como protagonista, Saboski como mentor, os seis heróis, a origem no quarto de Zero, o clique sincronizado com o céu e os Coletores — são tratados como base atual.
 
-O roteiro do capítulo 1 está em revisão. Os três primeiros quadros têm arte conceitual 9:16 para aprovação de design; os quadros restantes seguem como placeholders até essa aprovação. Os demais capítulos têm resumos de planejamento, não roteiros fechados.
+O roteiro do capítulo 1 está em revisão. Os quadros 1–19 têm arte conceitual 9:16 ainda sem aprovação final; 20–40 aguardam geração após a revisão do plano visual. Os demais capítulos têm resumos de planejamento, não roteiros fechados. As 30 capas também aguardam geração e usarão títulos renderizados pelo site.
